@@ -1,0 +1,13 @@
+train: C:\Users\lochana.marasingha\Documents\Wheat Project\ml-models\plot-segmentation\train\images
+val: C:\Users\lochana.marasingha\Documents\Wheat Project\ml-models\plot-segmentation\valid\images
+test: C:\Users\lochana.marasingha\Documents\Wheat Project\ml-models\plot-segmentation\test\images
+
+nc: 1
+names: ['plot']
+
+roboflow:
+  workspace: lochana-marasinghe
+  project: plot-segmentation-m28ge
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/lochana-marasinghe/plot-segmentation-m28ge/dataset/1
