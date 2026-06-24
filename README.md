@@ -8,7 +8,7 @@ One image contains 6 plots as shown in the figure below, which is a segmented im
   <img src="test_img_result/date_9-6-2024_13.0.11_1_sample_plot_seg.png" alt="test_img" width="600">
 </p>
 
-The individual masks for the 6 plots can be found in the [test_img_folder](test_img_folder) folder.
+The individual masks for the 6 plots can be found in the [test_img_result](test_img_result) folder.
 
 The model was converted to the ONNX format which reduced the model size from 43.06MB to 22.57MB, reducing the computational
 requirements.
