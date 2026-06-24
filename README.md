@@ -4,10 +4,11 @@ This repository contains an instance segmentation pipeline designed to segment p
 on a winter wheat field trial using a custom  YOLO-v11m-seg (Jocher et al., 2024) model.
 One image contains 6 plots as shown in the figure below, which is a segmented image from the test dataset.
 
-   <p align="center">
-     <img src="test_img_result/date_9-6-2024_13.0.11_1_sample_plot_seg.png" alt="test_img" width="600">
-   </p>
-The individual masks for the 6 plots can be found in ![this](test_img_result) folder.
+<p align="center">
+  <img src="test_img_result/date_9-6-2024_13.0.11_1_sample_plot_seg.png" alt="test_img" width="600">
+</p>
+
+The individual masks for the 6 plots can be found in the [test_img_folder](test_img_folder) folder.
 
 The model was converted to the ONNX format which reduced the model size from 43.06MB to 22.57MB, reducing the computational
 requirements.
@@ -37,7 +38,7 @@ The training logs show steady convergence and a strong mean Average Precision (m
 * **Minimal False Negatives:** Only 1 plot was missed by the model (classified as background), proving strong reliability across the dataset.
 * **Low Background Noise:** The model generated only 4 false positives (4 ghost detections) across the entire
 validation set, demonstrating high robustness against background clutter.
-Any such false positives are eliminated from the resulting masks by the downstream processing pipeline.
+Any such false positives are eliminated from the resulting mask sets by the downstream processing pipeline.
 
 
 ### Test Performance
@@ -46,4 +47,4 @@ Any such false positives are eliminated from the resulting masks by the downstre
 * Test Data Recall: 0.979
 * Test Data mAP 50-95: 0.817
 * Test Data mAP 50: 0.993
----
+
